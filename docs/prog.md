@@ -1,5 +1,10 @@
 # Télécharger le programme accessible, gros caractères
 
+## Novembre et décembre 2026
+- [Programme novembre et décembre 2026 - PDF](programme/2026/Programme%20Lieu-Dit%20novembre%20decembre%202026.pdf)
+- [Programme novembre et décembre 2026 - Libre Office](programme/2026/Programme%20Lieu-Dit%20novembre%20decembre%202026.odt)
+- [Programme novembre et décembre 2026 - Word](programme/2026/Programme%20Lieu-Dit%20novembre%20decembre%202026.docx)
+
 ## Octobre 2026
 - [Programme octobre 2026 - PDF](programme/2026/Programme%20Lieu-Dit%20octobre%202026.pdf)
 - [Programme octobre 2026 - Libre Office](programme/2026/Programme%20Lieu-Dit%20octobre%202026.odt)

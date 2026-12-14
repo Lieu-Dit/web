@@ -2,9 +2,9 @@
 
 <!-- Changer le mois en cours -->
 
-## Novembre 2026
+## Décembre 2026
 
-<ul class="playlist_lsf" id="lsf-11-26"></ul>
+<ul class="playlist_lsf" id="lsf-12-26"></ul>
 
 <!-- Ne pas toucher en dessous -->
 
@@ -34,6 +34,9 @@ Merci à Carole et Fabienne pour les vidéos LSF du programme !
 ## Programmes précédents
 
 <!-- ajouter le mois précédent -->
+### Novembre 2026
+<ul class="playlist_lsf" id="lsf-11-26"></ul>
+
 ### Octobre 2026
 <ul class="playlist_lsf" id="lsf-10-26"></ul>
 
@@ -106,6 +109,7 @@ Merci à Carole et Fabienne pour les vidéos LSF du programme !
         return base+"download?path=%2F"+yyyy+"%2F"+yyyy+"_"+mm+"&files="
     }
     // ajouter la ligne pour le mois en cours :
+    populate_list(playlist_12_2026, "lsf-12-26", getdirname(12,2026));
     populate_list(playlist_11_2026, "lsf-11-26", getdirname(11,2026));
     populate_list(playlist_10_2026, "lsf-10-26", getdirname(10,2026));
     populate_list(playlist_09_2026, "lsf-09-26", getdirname(09,2026));
@@ -117,5 +121,5 @@ Merci à Carole et Fabienne pour les vidéos LSF du programme !
     populate_list(playlist_04_2025, "lsf-04-25", getdirname(04,2025));
     populate_list(playlist_03_2025, "lsf-03-25", getdirname(03,2025));
     // mettre à jour la ligne suivante :
-    doo(null, getdirname(11,2026) + playlist_11_2026[0].url)
+    doo(null, getdirname(12,2026) + playlist_12_2026[0].url)
 </script>

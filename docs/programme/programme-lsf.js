@@ -1,3 +1,26 @@
+let playlist_12_2026 = [ 
+    {
+        title: "Samedi 5 décembre",
+        url:"01 Samedi 5 decembre 2026.mp4"
+    },
+    {
+        title: "Vendredi 11 décembre",
+        url:"02 Vendredi 11 decembre 2026.mp4"
+    },
+    {
+        title: "Samedi 12 décembre",
+        url:"03 Samedi 12 decembre 2026.mp4"
+    },
+    {
+        title: "Vendredi 18 décembre",
+        url:"04 Vendredi 18 decembre 2026.mp4"
+    },
+    {
+        title: "Samedi 19 décembre",
+        url:"05 Samedi 19 decembre 2026.mp4"
+    },
+]
+
 let playlist_11_2026 = [
      {
         title: "Mercredi 04 novembre",
